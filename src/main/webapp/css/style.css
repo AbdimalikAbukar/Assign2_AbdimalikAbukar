@@ -1,0 +1,60 @@
+body {
+  background: #ffffff;
+  font-size: 16px;
+}
+
+.outerBox {
+  width: 360px;
+  margin: 10px auto;        
+  padding: 20px;
+  border: 2px solid #999;  
+  border-radius: 2px;      
+  background-color: #fdfdfd;
+}
+
+
+.label {
+  width: 180px;
+  
+}
+
+.errCell {
+  width: 280px;
+}
+
+
+.err {
+  color: red;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.captchaBox {
+  width: 140px;
+  height: 80px;
+  border: 1px solid #999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+}
+
+.captchaImg {
+  max-width: 130px;
+  max-height: 70px;
+}
+
+.btnRow {
+  text-align: center;
+}
+
+.submitBtn {
+  background: #5aa9ff;
+  border: 1px solid #2b6cb0;
+  padding: 10px 28px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
